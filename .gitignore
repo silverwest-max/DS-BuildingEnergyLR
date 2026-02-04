@@ -1,0 +1,34 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Jupyter Notebook outputs
+*.nbconvert.ipynb
+
+# Python virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.xlsx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# PDF, Notebook, 코드 파일만 추적, 그 외는 제외
+# 예: PDF, ipynb, py 파일만 추적
+# 기타 불필요한 파일이 있으면 여기에 추가 가능
